@@ -1,0 +1,8 @@
+{
+  "require": {
+    "tecnickcom/tcpdf": "^6.10",
+    "phpoffice/phpword": "^1.4",
+    "endroid/qrcode": "^6.0",
+    "dompdf/dompdf": "^3.1"
+  }
+}
